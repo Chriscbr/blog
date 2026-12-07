@@ -4,7 +4,16 @@ title: "Review: How to Formalize All of Mathematics"
 
 Today I went in person to see an illuminating talk at NYU titled "How to Formalize All of Mathematics" by [Justin Asher](https://justinasher.me/).
 The audience was a mixed crowd of 50 some-odd students, researchers, and bystanders like myself (a meager programmer).
-Once the talk is uploaded, I'll update this post with a link.
+A recording of the talk is available on YouTube [here](https://www.youtube.com/watch?v=o6LyDQrVvO4).
+
+<center>
+
+<img src="/blog/assets/images/lean-nyc-dec-2026.png" width="500">
+<br>
+<i>(picture courtesy of @kirancodes)</i>
+
+</center>
+<br>
 
 The talk gave a whirlwind tour of the history of autoformalization of mathematics and where he thinks mathematics is going.
 Autoformalization refers to taking mathematical proofs, especially proofs already written in English in math books and journals from the past hundreds of years, and translating them into a proof language so that a computer can mechanically check every step of the proof to ensure there no logical holes or gaps.
