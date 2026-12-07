@@ -5,6 +5,7 @@ title: "Review: How to Formalize All of Mathematics"
 Today I went in person to see an illuminating talk at NYU titled "How to Formalize All of Mathematics" by [Justin Asher](https://justinasher.me/).
 The audience was a mixed crowd of 50 some-odd students, researchers, and bystanders like myself (a meager programmer).
 A recording of the talk is available on YouTube [here](https://www.youtube.com/watch?v=o6LyDQrVvO4).
+Here I just wanted to share my first-hand thoughts and opinions - but I highly recommend watching the recording if you're able.
 
 <center>
 
