@@ -11,7 +11,7 @@ Here I just wanted to share my first-hand thoughts and opinions - but I highly r
 
 <img src="/blog/assets/images/lean-nyc-dec-2026.png" width="500">
 <br>
-<i>(picture courtesy of @kirancodes)</i>
+<i>(picture credit to @kirancodes)</i>
 
 </center>
 <br>
