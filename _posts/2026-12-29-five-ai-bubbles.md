@@ -2,9 +2,6 @@
 title: There is more than one AI bubble
 ---
 
-> Disclaimer: I'm not an economist, so there may be inaccurracies and logical gaps in the writing below.
-> But I wanted to write it nonetheless to sharpen my thoughts on the topic and to serve as a way to look back on my views in the future. :-)
-
 In this post, I want to add nuance to a topic that has been in the zeitgeist for the past year or two, which is whether AI is a bubble.
 If we are to learn one thing from history, it's that bubbles, particularly the [economic kind](https://en.wikipedia.org/wiki/Economic_bubble), can have disastrous effects due to the social unrest that can occur when they burst: many people's jobs or assets can get displaced very suddenly, resulting in economic slowdowns and harder times for everyone.
 So it seems like a worthwhile question to consider given a lot of current economic investment is going into both the development of artificial intelligence and its applications.
